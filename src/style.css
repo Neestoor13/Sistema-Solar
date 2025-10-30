@@ -1,0 +1,177 @@
+/* ==== PANEL ESTILO "ESPACIAL" ==== */
+.lil-gui {
+  font-family: "Orbitron", sans-serif;
+  background: radial-gradient(circle at 20% 20%, #0b0b1e, #000);
+  border: 1px solid #00ffff44;
+  box-shadow: 0 0 10px #00ffff55;
+  border-radius: 10px;
+  color: #00f0ff;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  z-index: 10;
+}
+
+/* Cabecera futurista */
+.lil-gui .title {
+  background: linear-gradient(90deg, #001f3f, #003366);
+  color: #00ffff;
+  font-weight: bold;
+  text-shadow: 0 0 5px #00ffff;
+  border-bottom: 1px solid #00ffff33;
+}
+
+/* Botones y sliders */
+.lil-gui button,
+.lil-gui input,
+.lil-gui select {
+  background: #0b1b2b;
+  color: #00ffff;
+  border: 1px solid #00ffff44;
+  border-radius: 6px;
+  padding: 4px 8px;
+  transition: all 0.2s;
+}
+
+.lil-gui button:hover,
+.lil-gui input:hover,
+.lil-gui select:hover {
+  background: #00ffff22;
+  border-color: #00ffffaa;
+  box-shadow: 0 0 8px #00ffff55;
+}
+
+/* Checkbox futurista */
+.lil-gui input[type="checkbox"] {
+  accent-color: #00ffff;
+  width: 18px;
+  height: 18px;
+}
+
+/* Separadores */
+.lil-gui .controller {
+  border-bottom: 1px solid #00ffff22;
+  margin-bottom: 4px;
+}
+
+/* Scrollbar neón */
+.lil-gui::-webkit-scrollbar {
+  width: 6px;
+}
+.lil-gui::-webkit-scrollbar-thumb {
+  background: #00ffff55;
+  border-radius: 3px;
+}
+.lil-gui::-webkit-scrollbar-thumb:hover {
+  background: #00ffffaa;
+}
+
+/* ==== CONTENEDOR FAQ CON ESTILO "ESPACIAL" ==== */
+#faq {
+  position: absolute;
+  bottom: 30px;
+  left: 25px;
+  width: 300px;
+  max-height: 60vh;
+  overflow-y: auto;
+  padding: 15px;
+  background-color: rgba(0, 0, 0, 0.85);
+  color: #00f0ff;
+  font-family: "Orbitron", sans-serif;
+  font-size: 14px;
+  border: 1px solid #00ffff44;
+  border-radius: 10px;
+  box-shadow: 0 0 12px #00ffff55;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: true;
+  transition: opacity 0.3s, transform 0.3s;
+  opacity: 0;
+  transform: translateX(-100%);
+  z-index: 10;
+}
+
+#faq.show {
+  display: block;
+  opacity: 1;
+  transform: translateX(0);
+}
+
+#faq h3 {
+  margin-top: 0;
+  font-size: 20px;
+  text-shadow: 0 0 5px #00ffff;
+  border-bottom: 1px solid #00ffff33;
+  padding-bottom: 5px;
+}
+
+#faq ul {
+  padding-left: 10px;
+  margin: 0;
+}
+
+/* Scrollbar neón para el FAQ */
+#faq::-webkit-scrollbar {
+  width: 8px;
+}
+
+#faq::-webkit-scrollbar-track {
+  background: rgba(0, 255, 255, 0.05);
+  border-radius: 10px;
+}
+
+#faq::-webkit-scrollbar-thumb {
+  background: #00ffff55;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #00ffff88;
+}
+
+#faq::-webkit-scrollbar-thumb:hover {
+  background: #00ffffaa;
+  box-shadow: 0 0 15px #00ffff;
+}
+
+/* ==== BOTÓN FAQ CON ESTILO "ESPACIAL" ==== */
+#faqButton {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  padding: 8px 12px;
+  background: rgba(0, 0, 0, 0.6);
+  color: #00ffff;
+  font-family: "Orbitron", sans-serif;
+  font-weight: bold;
+  border: 1px solid #00ffff55;
+  border-radius: 8px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 0 0 8px #00ffff, 0 0 15px #00ffff33 inset;
+  transition: all 0.2s;
+  z-index: 11;
+}
+
+#faqButton:hover {
+  background: rgba(0, 0, 0, 0.8);
+  box-shadow: 0 0 12px #00ffff, 0 0 20px #00ffff55 inset;
+  color: #ffffff;
+}
+
+/* === REPRODUCTOR DE AUDIO CLÁSICO === */
+#audioPlayer {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 220px;
+  height: 30px;
+  border-radius: 20px;
+  background: rgba(0, 0, 0, 0.7);
+  border: 1px solid #00ffff55;
+  box-shadow: 0 0 10px #00ffff55;
+  z-index: 11;
+  outline: none;
+}
+
+#audioPlayer::-webkit-media-controls-panel {
+  color: #00ffff;
+  border-radius: 10px;
+}
